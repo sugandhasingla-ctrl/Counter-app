@@ -61,7 +61,7 @@ h1 {
 
 .btn:active {
   transform: translateY(0);
-  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+  box-shadow: 0 2px 4px rgb(0 0 1 / 10%);
 }
 
 /* Increment Button */
