@@ -1,1 +1,113 @@
-/* Ember supports plain CSS out of the box. More info: https://cli.emberjs.com/release/advanced-use/stylesheets/ */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.counter-app {
+  text-align: center;
+  padding: 50px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 48px;
+  color: #333;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+/* Counter Display */
+.counter-display {
+  font-size: 120px;
+  font-weight: bold;
+  color: #333;
+  margin: 40px 0;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+/* Button Styles */
+.btn {
+  padding: 15px 40px;
+  font-size: 20px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgb(0 0 0 / 10%);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgb(0 0 0 / 15%);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+}
+
+/* Increment Button */
+.btn-increment {
+  background-color: #4CAF50;
+}
+
+.btn-increment:hover {
+  background-color: #45a049;
+}
+
+/* Decrement Button */
+.btn-decrement {
+  background-color: #f44336;
+}
+
+.btn-decrement:hover {
+  background-color: #da190b;
+}
+
+/* Reset Button */
+.btn-reset {
+  background-color: #2196F3;
+}
+
+.btn-reset:hover {
+  background-color: #0b7dda;
+}
+
+/* Responsive Design */
+@media (width <= 600px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  .counter-display {
+    font-size: 80px;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
